@@ -1,175 +1,737 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vikas Mourya — Portfolio &amp; Writing | Vikas Digital</title>
+  <meta name="description" content="Personal portfolio and writing of Vikas Mourya (Vikas Digital). Exploring data analytics with SQL &amp; Power BI, Python automation, digital marketing, and modern web development.">
+  <meta name="author" content="Vikas Mourya">
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1115" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://vikasdigital.github.io/">
 
-        <link rel="stylesheet" href="assets/css/styles.css">
-        <link rel="icon" href="https://lh3.googleusercontent.com/pw/ABLVV86U67SC1qA_jm2U89KAlkbcwZzjaYsNb6e9vrnXWGMkanA8JjkWRQDLFfF2fcJ92cBXwoC1KSMUA7oyuEZYEuby5k6FDMl3MMRaulfC44KbjdDgfnpg=w2400"/>
-        <!-- =====BOX ICONS===== -->
-        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
-        <script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
-        <title>Vikas Mourya</title>
-    </head>
-    <body>
-        <!--===== HEADER =====-->
-        <header class="l-header">
-            <nav class="nav bd-grid">
-                <div>
-                    <a href="#home" class="nav__logo">VIKAS DIGITAL</a>
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vikas Mourya — Portfolio &amp; Writing">
+  <meta property="og:description" content="Data analytics, Python automation, digital marketing, and web development projects by Vikas Mourya.">
+  <meta property="og:url" content="https://vikasdigital.github.io/">
+  <meta property="og:site_name" content="Vikas Digital">
+  <meta property="og:image" content="https://vikasdigital.github.io/assets/img/project-ai-workbench.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@Frustratedvikas">
+  <meta name="twitter:title" content="Vikas Mourya — Portfolio &amp; Writing">
+  <meta name="twitter:description" content="Data analytics, Python automation, digital marketing, and web development projects by Vikas Mourya.">
+  <meta name="twitter:image" content="https://vikasdigital.github.io/assets/img/project-ai-workbench.jpg">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/img/perfil.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- Prevent theme flash before first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('vd-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vikas Mourya",
+    "alternateName": "Vikas Digital",
+    "url": "https://vikasdigital.github.io/",
+    "email": "mailto:vikasmourya121@gmail.com",
+    "sameAs": [
+      "https://github.com/vikasdigital",
+      "https://www.linkedin.com/in/vikas-mourya-145599132/",
+      "https://twitter.com/Frustratedvikas",
+      "https://t.me/vikasmouryaa",
+      "https://medium.com/@vikasmourya121"
+    ],
+    "knowsAbout": ["SQL", "MySQL", "Power BI", "Python", "Playwright", "Digital Marketing", "Web Development"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Vikas Digital home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="28" height="28" rx="7" fill="currentColor"/>
+            <path d="M7.5 8.5h2.9l3.6 9.4 3.6-9.4h2.9l-5.1 12h-2.8l-5.1-12Z" class="brand-mark-glyph"/>
+            <circle cx="20.5" cy="19.2" r="1.9" class="brand-mark-dot"/>
+          </svg>
+        </span>
+        <span class="brand-name">Vikas Digital</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#writing" class="nav-link">Writing</a></li>
+          <li><a href="#skills" class="nav-link">Capabilities</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          title="Switch color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-inner">
+      <ul class="drawer-list">
+        <li><a href="#work" class="drawer-link"><span class="mono-idx">01</span> Work</a></li>
+        <li><a href="#writing" class="drawer-link"><span class="mono-idx">02</span> Writing</a></li>
+        <li><a href="#skills" class="drawer-link"><span class="mono-idx">03</span> Capabilities</a></li>
+        <li><a href="#about" class="drawer-link"><span class="mono-idx">04</span> About</a></li>
+        <li><a href="#contact" class="drawer-link"><span class="mono-idx">05</span> Contact</a></li>
+      </ul>
+      <div class="drawer-footer">
+        <a
+          href="https://drive.google.com/uc?export=download&id=1lTZPaJACXVrT-_UL8ltYzY00tNBt1L48"
+          class="btn btn-primary btn-full"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Download CV
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <path d="M7 10l5 5 5-5"/>
+            <path d="M12 15V3"/>
+          </svg>
+        </a>
+        <p class="drawer-meta">vikasmourya121@gmail.com</p>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Vikas Digital &middot; India</p>
+          <h1 class="hero-title" id="hero-heading">
+            Vikas Mourya<br>
+            <span class="hero-title-serif">Data, automation &amp; digital craft.</span>
+          </h1>
+          <p class="hero-lead">
+            I turn raw data, Python workflows, and digital strategy into clear dashboards,
+            practical tools, and clean web experiences. This space collects my selected projects,
+            case studies, and ongoing notes.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">
+              Explore Work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a
+              href="https://drive.google.com/uc?export=download&id=1lTZPaJACXVrT-_UL8ltYzY00tNBt1L48"
+              class="btn btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Download CV
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <path d="M7 10l5 5 5-5"/>
+                <path d="M12 15V3"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="social-row" aria-label="Social links">
+            <a href="https://github.com/vikasdigital" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-1.05-.01-1.91-2.78.62-3.37-1.2-3.37-1.2-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.36-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.72 0 0 .84-.27 2.75 1.05A9.38 9.38 0 0 1 12 6.94c.85 0 1.7.12 2.5.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/vikas-mourya-145599132/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14ZM8.34 10.1H5.67V18h2.67v-7.9ZM7 6.1a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1Zm11.33 7.36c0-2.4-1.28-3.52-2.99-3.52-1.38 0-2 .76-2.34 1.3v-1.14h-2.66V18h2.66v-4.27c0-1.13.21-2.22 1.61-2.22 1.38 0 1.4 1.29 1.4 2.29V18h2.67l-.35-4.54Z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://twitter.com/Frustratedvikas" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="X (Twitter)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.24 2.25h3.31l-7.23 8.26L22.83 21.75h-6.66l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/>
+              </svg>
+              <span>X</span>
+            </a>
+            <a href="https://t.me/vikasmouryaa" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M21.9 4.6a1 1 0 0 0-1.32-.66L3.25 10.63a.96.96 0 0 0 .06 1.81l4.4 1.37 10.22-6.44a.3.3 0 0 1 .36.47l-8.28 7.47-.32 4.6a.65.65 0 0 0 1.1.5l2.44-2.34 4.54 3.35a.96.96 0 0 0 1.5-.57l2.68-15.49a1 1 0 0 0-.05-.76Z"/>
+              </svg>
+              <span>Telegram</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-portrait reveal" style="--delay: 120ms;">
+          <div class="portrait-frame">
+            <img
+              src="assets/img/portrait-vikas.jpg"
+              alt="Portrait of Vikas Mourya"
+              width="900"
+              height="1200"
+              fetchpriority="high"
+            >
+          </div>
+          <figcaption class="portrait-caption">
+            <span>Vikas Mourya</span>
+            <span class="caption-sep" aria-hidden="true">&middot;</span>
+            <span>Portfolio &amp; Blog</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Grounded Discipline Strip -->
+      <div class="container">
+        <div class="discipline-strip reveal" style="--delay: 180ms;">
+          <div class="discipline-item">
+            <span class="discipline-label">01 / Data &amp; BI</span>
+            <span class="discipline-value">SQL, MySQL &amp; Power BI</span>
+          </div>
+          <div class="discipline-item">
+            <span class="discipline-label">02 / Automation</span>
+            <span class="discipline-value">Python, Playwright &amp; AI Tools</span>
+          </div>
+          <div class="discipline-item">
+            <span class="discipline-label">03 / Growth &amp; Web</span>
+            <span class="discipline-value">Digital Marketing &amp; Front-end</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title" id="work-heading">Featured Projects</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="data">Data &amp; BI</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="automation">Automation</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="archive">Archive</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1: AI Workbench -->
+          <article class="project-card reveal" data-category="automation">
+            <a
+              href="https://github.com/vikasdigital/AI-workbench"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              <div class="project-media">
+                <img
+                  src="assets/img/project-ai-workbench.jpg"
+                  alt="Minimalist dark slate multi-screen command workspace illustration for AI Workbench"
+                  width="1200"
+                  height="675"
+                  loading="lazy"
+                >
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="meta-tag">Automation &middot; Python</span>
+                  <span class="meta-year">2026</span>
                 </div>
+                <h3 class="project-title">
+                  <span>AI Workbench</span>
+                  <svg class="arrow-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8"/>
+                  </svg>
+                </h3>
+                <p class="project-desc">
+                  Desktop command center built with Python, Tkinter, and Playwright to broadcast prompts
+                  simultaneously across ChatGPT, Gemini, and Claude.
+                </p>
+                <span class="project-footer-link">View source on GitHub</span>
+              </div>
+            </a>
+          </article>
 
-                <div class="nav__menu" id="nav-menu">
-                    <ul class="nav__list">
-                        <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
-                        <li class="nav__item"><a href="#about" class="nav__link">Projects</a></li>
-                        <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
-                        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
-                    </ul>
+          <!-- Project 2: Space Launch Analysis -->
+          <article class="project-card reveal" style="--delay: 80ms;" data-category="data">
+            <a
+              href="https://medium.com/@vikasmourya121/space-launch-analysis-4c5f48ace6b3"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              <div class="project-media">
+                <img
+                  src="assets/img/project-space-analysis.jpg"
+                  alt="Editorial trajectory and bar chart artwork representing Space Launch Analysis in Power BI"
+                  width="1200"
+                  height="675"
+                  loading="lazy"
+                >
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="meta-tag">Data &amp; BI &middot; Power BI</span>
+                  <span class="meta-year">Case Study</span>
                 </div>
+                <h3 class="project-title">
+                  <span>Space Launch Analysis</span>
+                  <svg class="arrow-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8"/>
+                  </svg>
+                </h3>
+                <p class="project-desc">
+                  Interactive Power BI report and published walkthrough examining historical orbital
+                  launch activity, mission outcomes, and trends over time.
+                </p>
+                <span class="project-footer-link">Read article on Medium</span>
+              </div>
+            </a>
+          </article>
 
-                <div class="nav__toggle" id="nav-toggle">
-                    <i class='bx bx-menu'></i>
+          <!-- Project 3: MySQL Analytics -->
+          <article class="project-card reveal" data-category="data">
+            <a
+              href="https://plausible-raver-52b.notion.site/b033cea069a943ba91030d81ba3a3f96"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              <div class="project-media">
+                <img
+                  src="assets/img/project-sql-analytics.jpg"
+                  alt="Stacked architectural blocks connected by relational lines representing MySQL analytics"
+                  width="1200"
+                  height="675"
+                  loading="lazy"
+                >
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="meta-tag">Data &amp; BI &middot; MySQL</span>
+                  <span class="meta-year">Notebook</span>
                 </div>
-            </nav>
-        </header>
+                <h3 class="project-title">
+                  <span>MySQL Analytics Collection</span>
+                  <svg class="arrow-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8"/>
+                  </svg>
+                </h3>
+                <p class="project-desc">
+                  Curated Notion repository of SQL queries, relational exploration, and structured
+                  analysis exercises focused on answering practical business questions.
+                </p>
+                <span class="project-footer-link">Open collection on Notion</span>
+              </div>
+            </a>
+          </article>
 
-        <main class="l-main">
-            <!--===== HOME =====-->
-            <section class="home bd-grid" id="home">
-                <div class="home__data">
-                    <h1 class="home__title">Hi,<br>I'am <span class="home__title-color">Vikas.</span><br></h1>
-                    <a href="https://drive.google.com/uc?export=download&id=1lTZPaJACXVrT-_UL8ltYzY00tNBt1L48" class="button">Download CV</a>
+          <!-- Project 4: Other Projects Archive -->
+          <article class="project-card reveal" style="--delay: 80ms;" data-category="archive">
+            <a
+              href="https://plausible-raver-52b.notion.site/7a1987cc37c84d1183283555e0f11d1a"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+            >
+              <div class="project-media">
+                <img
+                  src="assets/img/project-archive-lab.jpg"
+                  alt="Minimalist desk notebook, pen, phone, and wireframe card representing project experiments"
+                  width="1200"
+                  height="675"
+                  loading="lazy"
+                >
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="meta-tag">Archive &middot; Experiments</span>
+                  <span class="meta-year">Ongoing</span>
                 </div>
-                <div class="home__img">
-                    <img src="https://lh3.googleusercontent.com/pw/ABLVV86U67SC1qA_jm2U89KAlkbcwZzjaYsNb6e9vrnXWGMkanA8JjkWRQDLFfF2fcJ92cBXwoC1KSMUA7oyuEZYEuby5k6FDMl3MMRaulfC44KbjdDgfnpg=w2400" height ="250px" min-width = "250px" max-width=" 400px" alt="image">
-                </div>
-                <div class="home__social">
-                    <a href="https://www.linkedin.com/in/vikas-mourya-145599132/" target="_blank" class="home__social-icon"><i class='bx bxl-linkedin' ></i></a>
-                    <a href="https://twitter.com/Frustratedvikas" target="_blank" class="home__social-icon"><i class='bx bxl-twitter' ></i></a>
-                    <a href="https://t.me/vikasmouryaa" target="_blank" class="home__social-icon"><i class='bx bxl-telegram' ></i></a>
-                    <a href="mailto:vikasmourya121@gmail.com" target="_blank" class="home__social-icon"><i class='bx bx-envelope' ></i></a>
-                </div>
-                    
-            </section>
-            <br>
-                
+                <h3 class="project-title">
+                  <span>Other Projects &amp; Lab Notes</span>
+                  <svg class="arrow-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8"/>
+                  </svg>
+                </h3>
+                <p class="project-desc">
+                  An evolving index of smaller builds, digital workflow experiments, and practice
+                  projects documented outside the main showcase.
+                </p>
+                <span class="project-footer-link">Browse archive on Notion</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
 
-            <!--===== ABOUT =====-->
-            <section class="about section " id="about">
-                <h2 class="section-title">Projects</h2>
+    <!-- Writing & Blog Index -->
+    <section class="section section-alt" id="writing" aria-labelledby="writing-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Blog &amp; Notes</p>
+            <h2 class="section-title" id="writing-heading">Writing &amp; Case Studies</h2>
+          </div>
+          <p class="section-aside">
+            Essays, dashboard walkthroughs, and project documentation published across Medium, Notion, and GitHub.
+          </p>
+        </div>
 
-                <div class="about__container bd-grid">
-                    <div class="about__img">
-                        <img  src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=815&q=80" alt="">
-                    </div>
-                    <div>
-                        <h2 class="about__subtitle"></h2>
-                        
-                        
-                        <div class="about__container bd-grid">           
-                            <a href = "https://plausible-raver-52b.notion.site/b033cea069a943ba91030d81ba3a3f96"><h2 class="button"> MySql</h2></a>
-                            <a href = "https://medium.com/@vikasmourya121/space-launch-analysis-4c5f48ace6b3"><h2 class="button">Power BI</h2></a>
-                            <a href = "https://plausible-raver-52b.notion.site/7a1987cc37c84d1183283555e0f11d1a"><h2 class="button">Other Projects</h2></a>
-                         
-                        </div>
-                                 
-                    </div>                                   
-                </div>
-            </section>
-
-            <!--===== SKILLS =====-->
-            <section class="skills section" id="skills">
-                <h2 class="section-title">Skills</h2>
-                
-
-                <div class="skills__container bd-grid"> 
-                    <div>              
-                        <img src="assets/img/work3.jpg" alt="" class="skills__img">
-                    </div>         
-                    <div>
-                        <h2 class="skills__subtitle">Professional Skills</h2>
-                        
-                    
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-microsoft skills__icon'></i>
-                                <span class="skills__name">MS Office</span>
-                            </div>
-                            <div class="skills__bar skills__css">
-                                
-                            </div>
-                            <div>
-                                <span class="skills__percentage"></span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bx-desktop skills__icon'></i>
-                                <span class="skills__name">Digital Marketing</span>
-                            </div>
-                            <div class="skills__bar skills__ux">
-                                
-                            </div>
-                            <div>
-                                <span class="skills__percentage"></span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bx-data skills__icon'></i>
-                                <span class="skills__name">Sql & Power BI</span>
-                            </div>
-                            <div class="skills__bar skills__js">
-                                
-                            </div>
-                            <div>
-                                <span class="skills__percentage"></span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-html5 skills__icon'></i>
-                                <span class="skills__name">Web Development & python</span>
-                            </div>
-                            <div class="skills__bar skills__html">
-
-                            </div>
-                            <div>
-                                <span class="skills__percentage"></span>
-                            </div>
-                        </div>
-                        
-                        
-                    </div>
-                    
-                    
-                </div>
-            </section>
-
-         
-            <!--===== CONTACT =====-->
-            <section class="contact section" id="contact">
-            </section>
-        </main>
-
-        <!--===== FOOTER =====-->
-        <footer class="footer">
-            <p class="footer__title">Contact me on : 8262889898 </p>
-            <div class="footer__social">
-                <a href="https://www.linkedin.com/in/vikas-mourya-145599132/" target="_blank" class="footer__icon"><i class='bx bxl-linkedin' ></i></a>
-                <a href="https://twitter.com/Frustratedvikas" target="_blank" class="footer__icon"><i class='bx bxl-twitter' ></i></a>
-                <a href="https://t.me/vikasmouryaa" target="_blank" class="footer__icon"><i class='bx bxl-telegram' ></i></a>
-                <a href="mailto:vikasmourya121@gmail.com" target="_blank" class="footer__icon"><i class='bx bx-envelope' ></i></a>
+        <div class="writing-list" role="list">
+          <a
+            href="https://medium.com/@vikasmourya121/space-launch-analysis-4c5f48ace6b3"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="writing-row reveal"
+            role="listitem"
+          >
+            <div class="writing-main">
+              <span class="writing-idx">01</span>
+              <div>
+                <h3 class="writing-title">Space Launch Analysis with Power BI</h3>
+                <p class="writing-excerpt">Visualizing launch trends, agencies, and mission success rates in a published Medium walkthrough.</p>
+              </div>
             </div>
-            <p>&#169; 2023-24 Made with ❤ by Vikas</p>
-        </footer>
+            <div class="writing-meta">
+              <span class="writing-platform">Medium &middot; Power BI</span>
+              <svg class="arrow-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8"/>
+              </svg>
+            </div>
+          </a>
 
+          <a
+            href="https://github.com/vikasdigital/AI-workbench"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="writing-row reveal"
+            style="--delay: 60ms;"
+            role="listitem"
+          >
+            <div class="writing-main">
+              <span class="writing-idx">02</span>
+              <div>
+                <h3 class="writing-title">AI Workbench: Multi-Model Prompt Control Bar</h3>
+                <p class="writing-excerpt">Source code and setup for a Python + Playwright utility controlling ChatGPT, Gemini, and Claude together.</p>
+              </div>
+            </div>
+            <div class="writing-meta">
+              <span class="writing-platform">GitHub &middot; Python</span>
+              <svg class="arrow-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8"/>
+              </svg>
+            </div>
+          </a>
 
-        <!--===== SCROLL REVEAL =====-->
-        <script src="https://unpkg.com/scrollreveal"></script>
+          <a
+            href="https://plausible-raver-52b.notion.site/b033cea069a943ba91030d81ba3a3f96"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="writing-row reveal"
+            style="--delay: 120ms;"
+            role="listitem"
+          >
+            <div class="writing-main">
+              <span class="writing-idx">03</span>
+              <div>
+                <h3 class="writing-title">MySQL Queries &amp; Analysis Notes</h3>
+                <p class="writing-excerpt">Structured SQL problems, query logic, and takeaways organized as an open Notion notebook.</p>
+              </div>
+            </div>
+            <div class="writing-meta">
+              <span class="writing-platform">Notion &middot; SQL</span>
+              <svg class="arrow-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8"/>
+              </svg>
+            </div>
+          </a>
 
-        <!--===== MAIN JS =====-->
-        <script src="assets/js/main.js"></script>
-    </body>
+          <a
+            href="https://github.com/vikasdigital/coffee_machine_"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="writing-row reveal"
+            style="--delay: 180ms;"
+            role="listitem"
+          >
+            <div class="writing-main">
+              <span class="writing-idx">04</span>
+              <div>
+                <h3 class="writing-title">Python Practice Log: Coffee Machine Simulation</h3>
+                <p class="writing-excerpt">Early Python state-management exercise from my coding practice archive on GitHub.</p>
+              </div>
+            </div>
+            <div class="writing-meta">
+              <span class="writing-platform">GitHub &middot; Archive</span>
+              <svg class="arrow-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8"/>
+              </svg>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities / Skills -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Capabilities</p>
+            <h2 class="section-title" id="skills-heading">Tools &amp; Core Skills</h2>
+          </div>
+          <p class="section-aside">
+            A practical mix of analytics, automation, digital marketing, and web fundamentals.
+          </p>
+        </div>
+
+        <div class="capabilities-grid">
+          <div class="capability-item reveal">
+            <span class="capability-idx">01</span>
+            <h3 class="capability-title">SQL &amp; Power BI</h3>
+            <p class="capability-desc">
+              Querying relational datasets in MySQL, structuring data models, and building clear Power BI reports that support decisions.
+            </p>
+            <ul class="capability-tags" aria-label="SQL and Power BI tools">
+              <li>MySQL</li>
+              <li>Power BI</li>
+              <li>Data Analysis</li>
+            </ul>
+          </div>
+
+          <div class="capability-item reveal" style="--delay: 70ms;">
+            <span class="capability-idx">02</span>
+            <h3 class="capability-title">Python &amp; Automation</h3>
+            <p class="capability-desc">
+              Writing Python scripts and browser-automation utilities with Playwright to streamline repetitive tasks and AI workflows.
+            </p>
+            <ul class="capability-tags" aria-label="Python and automation tools">
+              <li>Python</li>
+              <li>Playwright</li>
+              <li>Tkinter</li>
+            </ul>
+          </div>
+
+          <div class="capability-item reveal" style="--delay: 140ms;">
+            <span class="capability-idx">03</span>
+            <h3 class="capability-title">Digital Marketing</h3>
+            <p class="capability-desc">
+              Understanding audience intent, campaign tracking, content positioning, and performance insights to drive measurable growth.
+            </p>
+            <ul class="capability-tags" aria-label="Digital marketing areas">
+              <li>Strategy</li>
+              <li>Analytics</li>
+              <li>Content</li>
+            </ul>
+          </div>
+
+          <div class="capability-item reveal" style="--delay: 210ms;">
+            <span class="capability-idx">04</span>
+            <h3 class="capability-title">Web &amp; Office Productivity</h3>
+            <p class="capability-desc">
+              Building clean, responsive pages with HTML, CSS, and JavaScript alongside dependable reporting workflows in MS Office.
+            </p>
+            <ul class="capability-tags" aria-label="Web and productivity tools">
+              <li>HTML / CSS / JS</li>
+              <li>MS Office</li>
+              <li>Reporting</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-alt" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="reveal">
+          <p class="eyebrow">About</p>
+          <h2 class="section-title" id="about-heading">
+            Curious builder focused on <span class="serif-accent">clarity</span> and practical impact.
+          </h2>
+        </div>
+
+        <div class="about-body reveal" style="--delay: 100ms;">
+          <p>
+            I'm Vikas Mourya — the person behind <strong>Vikas Digital</strong>. I enjoy working at the
+            intersection of data, automation, and digital communication: taking messy spreadsheets,
+            databases, or multi-step workflows and turning them into tools and insights people can actually use.
+          </p>
+          <p>
+            Whether it's analyzing orbital launches in Power BI, practicing structured problem solving in
+            MySQL, or building a Python command bar to coordinate modern AI tools, I focus on learning in
+            public and keeping my work clean, legible, and useful.
+          </p>
+
+          <dl class="about-facts">
+            <div>
+              <dt>Location</dt>
+              <dd>India</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Data Analytics, Automation &amp; Web</dd>
+            </div>
+            <div>
+              <dt>Availability</dt>
+              <dd>Open to roles &amp; collaborations</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <p class="eyebrow">Get in Touch</p>
+          <h2 class="contact-heading" id="contact-heading">
+            Have a project, role, or idea in mind?<br>
+            <span class="serif-accent">Let's talk.</span>
+          </h2>
+          <p class="contact-lead">
+            The fastest way to reach me is by email or LinkedIn. I'm always happy to connect about
+            analytics, automation, digital work, or interesting collaborations.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:vikasmourya121@gmail.com" class="btn btn-primary btn-lg">
+              vikasmourya121@gmail.com
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="M3 7l9 6 9-6"/>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary btn-lg" id="copy-email-btn" data-email="vikasmourya121@gmail.com">
+              <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="12" height="12" rx="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5"/>
+              </svg>
+              <span id="copy-email-label">Copy Email</span>
+            </button>
+          </div>
+          <span class="sr-only" id="copy-status" aria-live="polite"></span>
+
+          <div class="contact-details">
+            <a href="tel:+918262889898" class="contact-detail-link">
+              <span class="detail-label">Phone</span>
+              <span class="detail-value">+91 8262889898</span>
+            </a>
+            <a href="https://www.linkedin.com/in/vikas-mourya-145599132/" target="_blank" rel="noopener noreferrer" class="contact-detail-link">
+              <span class="detail-label">LinkedIn</span>
+              <span class="detail-value">in/vikas-mourya</span>
+            </a>
+            <a href="https://t.me/vikasmouryaa" target="_blank" rel="noopener noreferrer" class="contact-detail-link">
+              <span class="detail-label">Telegram</span>
+              <span class="detail-value">@vikasmouryaa</span>
+            </a>
+            <a href="https://twitter.com/Frustratedvikas" target="_blank" rel="noopener noreferrer" class="contact-detail-link">
+              <span class="detail-label">X (Twitter)</span>
+              <span class="detail-value">@Frustratedvikas</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a href="#home" class="footer-brand">Vikas Digital</a>
+        <p class="footer-copy">&copy; <span id="current-year">2026</span> Vikas Mourya. Built for GitHub Pages.</p>
+      </div>
+      <div class="footer-right">
+        <a href="#work">Work</a>
+        <a href="#writing">Writing</a>
+        <a href="#skills">Capabilities</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/vikasdigital" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          Top
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
 </html>
